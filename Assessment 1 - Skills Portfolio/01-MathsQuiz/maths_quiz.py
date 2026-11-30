@@ -2,8 +2,6 @@ import tkinter as tk
 from tkinter import messagebox
 import random
 
-# AI assistance: ChatGPT was used to assist with code
-
 # Quiz variables
 difficulty = ""
 question_number = 0
