@@ -3,10 +3,6 @@ import tkinter as tk
 from tkinter import ttk, messagebox, simpledialog
 from pathlib import Path
 
-# AI acknowledgement:
-# ChatGPT assisted with code generation, GUI design,
-# file handling and programming explanations.
-
 file_path = (
     Path(__file__).resolve().parent.parent
     / "A1 - Resources"
